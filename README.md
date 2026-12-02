@@ -132,6 +132,6 @@ In `animated-ascii.js` you can also change:
 4. Every frame, each character gets small offsets for breathing, hair, cursor and ripples; eye
    characters are swapped to move the pupils and close the lids.
 
-## License
+## Author
 
-[MIT](LICENSE): free to use, change and share.
+# Preet Patel
